@@ -1,7 +1,7 @@
 | Distro   | Image  | Status
 | ------   | -----  | ------
 | Alpine   |
-| Arch     | base-devel | [works](https://github.com/toolbox-images/toolbox-images/tree/main/images/arch)
+| Arch     | archlinux:base-devel | [works](https://github.com/toolbox-images/toolbox-images/tree/main/images/arch)
 | CentOS   | centos:8 | `failed to bind /var/mnt to /run/host/var/mnt`
 | CentOS Stream | centos:stream8 | works
 |          | centos:stream9 | missing `mount`

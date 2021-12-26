@@ -5,7 +5,7 @@ Arch     | base-devel | [works](https://github.com/toolbox-images/toolbox-images
 CentOS   | centos:8 | `failed to bind /var/mnt to /run/host/var/mnt`
 CentOS Stream | centos:stream8 | works
          | centos:stream9 | missing `mount`
-Debian   | 
+Debian   |       |
 Fedora   | Base  |
 OpenSuSe | opensuse/toolbox:latest | works
 RHEL     | ubi:7  | `wrong fs type, bad option, bad superblock on /run/host/var/mnt`
